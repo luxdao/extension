@@ -1,5 +1,5 @@
 {
-  "name": "@luxfi/wallet-extension",
+  "name": "@luxdao/wallet-extension",
   "version": "1.0.0",
   "description": "Lux Wallet - A self-custody crypto wallet for the Lux ecosystem",
   "private": true,
